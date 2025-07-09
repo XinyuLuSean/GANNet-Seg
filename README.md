@@ -1,5 +1,5 @@
 # GANet-Seg: Adversarial Learning for Brain Tumor Segmentation with Hybrid Generative Models
-![CI](https://github.com/Qifei-C/GANNet-Seg/actions/workflows/ci.yml/badge.svg)
+
 ![License](https://img.shields.io/github/license/Qifei-C/GANNet-Seg)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 [![arXiv](https://img.shields.io/badge/arXiv-2506.21245-b31b1b.svg)](https://arxiv.org/abs/2506.21245)
