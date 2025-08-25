@@ -4,7 +4,7 @@
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 [![arXiv](https://img.shields.io/badge/arXiv-2506.21245-b31b1b.svg)](https://arxiv.org/abs/2506.21245)
 
-*Author: [Qifei Cui](mailto:qifei@seas.upenn.edu), Xinyu Lu
+*Author: [Qifei Cui](mailto:qifei@seas.upenn.edu), [Xinyu Lu](mailto:xinyulu@seas.upenn.edu)
 
 ![546FP_Poster (1)-1](https://github.com/user-attachments/assets/50c16910-1ca1-4cab-8353-f1b077e38b91)
 
